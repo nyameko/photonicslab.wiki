@@ -20,4 +20,4 @@ Use an explicit `np.random.default_rng(seed)`. With small event counts shot/Pois
 
 Report physical assumptions, equations/reference, units, grid/seed, numerical convergence, data/error bars, version and minimal reproduction. Do not claim calibrated single-photon electronics, full SPDC or secure QKD from educational demonstrations.
 
-See [test guide](Validation-and-testing.md) and [issue tracker](https://github.com/nyameko/photonicslab/issues).
+See [test guide](https://github.com/nyameko/photonicslab/wiki/Validation-and-testing) and [issue tracker](https://github.com/nyameko/photonicslab/issues).

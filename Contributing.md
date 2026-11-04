@@ -4,4 +4,4 @@ Submit an issue with the physical experiment, supported regime, predicted observ
 
 Use reviewed branches, run `uv` quality checks, update supported API docs, keep legacy files archived, and mark future solvers as future. Do not introduce hardware control, closed datasets or nonredistributable solver code by accident. Licence remains GPL-3.0-only; inspect compatibility when importing external code.
 
-When asking for support provide Python/version, command, expected versus observed physics, seed/grid, stack trace without private data, and a source revision. See [Developer guide](Developer-guide.md) and [wiki editorial policy](https://github.com/nyameko/photonicslab/blob/main/docs/WIKI_PUBLISHING.md).
+When asking for support provide Python/version, command, expected versus observed physics, seed/grid, stack trace without private data, and a source revision. See [Developer guide](https://github.com/nyameko/photonicslab/wiki/Developer-guide) and [wiki editorial policy](https://github.com/nyameko/photonicslab/blob/main/docs/WIKI_PUBLISHING.md).
